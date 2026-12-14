@@ -6,6 +6,8 @@ const environment = process.env.SDKWORK_ENVIRONMENT ?? 'prod';
 const port = Number(process.env.SDKWORK_DEV_PORT ?? '__SURFACE_PORT__');
 
 export default defineConfig({
+  // React must resolve to one instance: a second copy makes every hook in it read a null dispatcher.
+  resolve: { dedupe: ['react', 'react-dom'] },
   base: './',
   plugins: [react()],
   define: {

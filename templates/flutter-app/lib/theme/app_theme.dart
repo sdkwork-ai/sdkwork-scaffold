@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Tech-blue, flat, borderless. Mirrors the sdkwork-doctor visual baseline.
 const Color kTechBlue = Color(0xFF0A5CFF);

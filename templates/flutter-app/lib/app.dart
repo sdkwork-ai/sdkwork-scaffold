@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'auth/social/social_auth_factory.dart';
 import 'auth/social/social_auth_launcher.dart';
